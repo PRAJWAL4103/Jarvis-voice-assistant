@@ -1,0 +1,47 @@
+# Local binaries, models, and caches (10+ GB — never commit these!)
+app/
+models/
+cache/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.*
+credentials.*
+
+# Generated audio, logs, and temporary files
+*.wav
+*.mp3
+*.log
+tmp/
+temp/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows and macOS metadata
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store

@@ -1,0 +1,7 @@
+# Direct dependencies for Jarvis and Ultron
+# Tested on Windows 10/11 with Python 3.12.10
+ddgs>=9.0
+faster-whisper>=1.2
+numpy>=2.0
+ollama>=0.6
+sounddevice>=0.5
